@@ -1,0 +1,17 @@
+### Insere um cliente
+POST http://localhost:8080/clientes
+Content-Type: application/json
+
+{
+  "nome": "João Silva",
+  "contatos" : [
+    {
+      "telefone": "71987654321",
+      "email": "joao45@gmail.com"
+    },
+    {
+      "telefone": "71986574321",
+      "email": "mauricio8765@gmail.com"
+    }
+  ]
+}
